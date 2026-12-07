@@ -1,0 +1,15 @@
+site_name: waya
+copyright: 'Author: <a href="mailto:luzhanhui@boe.com.cn">luzhanhui@boe.com.cn</a>'
+
+theme:
+    name: bootstrap
+extra_css:
+    - style.css
+extra_javascript:
+    - injection.js
+nav:
+    - 首页: index.md
+    - 设计文档:
+        - 项目设计概述: waya项目设计说明.md
+        - 交互设计详述: 交互设计详述.md
+        - 追溯设计详述: 追溯设计详述.md

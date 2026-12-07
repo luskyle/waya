@@ -1,0 +1,14 @@
+test.json
+__pycache__
+
+test/log
+test/obj
+test/hello*_*
+
+waya.egg-info
+build
+dist
+
+xxx
+ttt
+test_*
